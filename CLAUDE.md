@@ -125,7 +125,9 @@ must share one `react-native-nitro-modules` runtime. `react-native-iap@14.7.x` p
 `react-native-nitro-google-signin@1.3.0` (the last release built against 0.35.x).
 Do not bump either loosely — `nitro-google-signin@2.x` is built against 0.36.5 and
 pulling it in breaks the IAP paywall's peer range. Moving to 2.x requires upgrading
-`react-native-iap` to 16.x (peers `^0.36.5`) at the same time.
+`react-native-iap` to 16.x or later (16.x and 17.x peer on `>=0.36.5`) at the same
+time — both are major API changes. Nitro 0.35.10 was built against RN 0.85 and is
+untested on RN 0.88 (SDK 58); plan this migration together with the next SDK upgrade.
 
 **Pattern for native-only code:**
 ```typescript
