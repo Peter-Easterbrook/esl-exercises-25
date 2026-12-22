@@ -177,7 +177,6 @@ esl-exercises-25/
 │
 └── utils/                           # Utility functions
     ├── adminSetup.ts                # Admin user setup
-    ├── debugFirestore.ts            # Development utilities
     └── languageHelpers.ts           # Multi-language helpers
 ```
 
