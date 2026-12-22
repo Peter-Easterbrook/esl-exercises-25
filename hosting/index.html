@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#fafbfc" />
+    <title>ESL Exercises</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <!--
+      Served at https://esl-exercises.firebaseapp.com. The password reset email
+      sends people here when they tap Continue (see sendPasswordReset in
+      contexts/AuthContext.tsx). Deploy: firebase deploy --only hosting
+    -->
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+
+      body {
+        min-height: 100vh;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background: #fafbfc;
+        color: #444444;
+        font: 17px/1.55 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      }
+
+      main {
+        width: 100%;
+        max-width: 420px;
+        padding: 36px 28px;
+        background: #ffffff;
+        border: 1px solid rgba(105, 150, 179, 0.2);
+        border-radius: 16px;
+        box-shadow: 0 4px 8px rgba(0, 76, 109, 0.08);
+      }
+
+      .app {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 20px;
+        color: #3d708f;
+        font-size: 19px;
+        font-weight: 600;
+      }
+
+      h1 {
+        margin-bottom: 12px;
+        color: #004c6d;
+        font-size: 26px;
+        line-height: 1.25;
+        text-wrap: balance;
+      }
+
+      .help {
+        margin-top: 24px;
+        padding-top: 20px;
+        border-top: 1px solid #eeeeee;
+        font-size: 15px;
+      }
+
+      a {
+        color: #004c6d;
+        overflow-wrap: anywhere;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="app">
+        <img src="favicon.png" alt="" width="64" height="64" />
+        ESL Exercises
+      </div>
+      <h1>You can go back to the app now</h1>
+      <p>
+        If you have just changed your password, open the ESL Exercises app and
+        log in with your new password.
+      </p>
+      <p class="help">
+        Need help? Email
+        <a href="mailto:support@onestepweb.dev">support@onestepweb.dev</a>
+      </p>
+    </main>
+  </body>
+</html>

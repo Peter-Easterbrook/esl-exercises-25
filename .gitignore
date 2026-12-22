@@ -62,3 +62,6 @@ null
 # secret (the .env also holds GOOGLE_CLIENT_SECRET). Keep it out of a public repo.
 production.json
 *.env.json
+
+# Firebase CLI deploy cache
+.firebase/
