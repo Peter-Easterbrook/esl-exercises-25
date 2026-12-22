@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
   <head>
     <meta charset="UTF-8" />
@@ -26,7 +26,12 @@
         padding: 24px;
         background: #fafbfc;
         color: #444444;
-        font: 17px/1.55 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        font:
+          17px/1.55 system-ui,
+          -apple-system,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
       }
 
       main {
@@ -54,7 +59,11 @@
         color: #004c6d;
         font-size: 26px;
         line-height: 1.25;
-        text-wrap: balance;
+        overflow-wrap: break-word;
+        hyphens: auto;
+        text-align: center;
+        text-wrap: pretty;
+        font-weight: 400;
       }
 
       .help {
